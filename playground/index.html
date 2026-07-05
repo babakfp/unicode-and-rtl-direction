@@ -5,9 +5,6 @@
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="/modern-normalize.css" />
-        <title>rtl-testing-ground</title>
-    </head>
-    <body>
         <style>
             * {
                 border: none;
@@ -58,14 +55,26 @@ A 100 - 900 = -800
                     .forEach((el) => (el.innerHTML = content.trimStart()))
             })
         </script>
+        <title>rtl-testing-ground</title>
+    </head>
+    <body>
+        <p dir="auto">ت ۱۰۰</p>
+        <p dir="auto">
+            ت
+            <span>۱۰۰ - ۹۰۰ = -۸۰۰</span>
+        </p>
+        <p dir="auto">
+            ت
+            <span style="unicode-bidi: plaintext">۱۰۰ - ۹۰۰ = -۸۰۰</span>
+        </p>
 
-        <label>⬇️ LTR</label>
+        <!-- <label>⬇️ LTR</label>
         <textarea dir="ltr"></textarea>
 
         <label>⬇️ RTL</label>
         <textarea dir="rtl"></textarea>
 
         <label>⬇️ Auto</label>
-        <textarea dir="auto"></textarea>
+        <textarea dir="auto"></textarea> -->
     </body>
 </html>
