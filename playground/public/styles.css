@@ -1,5 +1,8 @@
 @import "/modern-normalize.css";
 
+html {
+    font-size: 32px;
+}
 *,
 ::before,
 ::after {
