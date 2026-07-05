@@ -6,9 +6,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="/modern-normalize.css" />
         <style>
-            * {
+            *,
+            ::before,
+            ::after {
                 border: none;
                 scrollbar-width: none;
+                font-family: "Geist", "Vazirmatn";
             }
             :root,
             textarea {
@@ -20,7 +23,6 @@
                 width: 100%;
                 padding: 1rem;
                 min-height: 100vh;
-                font-family: "Vazirmatn";
             }
             label {
                 padding: 0.5rem 1rem;
@@ -68,13 +70,13 @@ A 100 - 900 = -800
             <span style="unicode-bidi: plaintext">۱۰۰ - ۹۰۰ = -۸۰۰</span>
         </p>
 
-        <!-- <label>⬇️ LTR</label>
+        <label>⬇️ LTR</label>
         <textarea dir="ltr"></textarea>
 
         <label>⬇️ RTL</label>
         <textarea dir="rtl"></textarea>
 
         <label>⬇️ Auto</label>
-        <textarea dir="auto"></textarea> -->
+        <textarea dir="auto"></textarea>
     </body>
 </html>
