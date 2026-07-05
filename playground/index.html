@@ -12,6 +12,7 @@
                 border: none;
                 scrollbar-width: none;
                 font-family: "Geist", "Vazirmatn";
+                outline: none;
             }
             :root,
             textarea {
@@ -60,15 +61,39 @@ A 100 - 900 = -800
         <title>rtl-testing-ground</title>
     </head>
     <body>
-        <p dir="auto">ت ۱۰۰</p>
-        <p dir="auto">
-            ت
-            <span>۱۰۰ - ۹۰۰ = -۸۰۰</span>
-        </p>
-        <p dir="auto">
-            ت
-            <span style="unicode-bidi: plaintext">۱۰۰ - ۹۰۰ = -۸۰۰</span>
-        </p>
+        <label>⬇️ CONTENT EDITABLE</label>
+        <div contenteditable style="padding: 1rem; height: 100vh">
+            <p>100 900</p>
+            <p>100-900</p>
+            <p>100 - 900 = -800</p>
+
+            <p>۱۰۰ ۹۰۰</p>
+            <p>۱۰۰-۹۰۰</p>
+            <p>۱۰۰ - ۹۰۰ = -۸۰۰</p>
+
+            <p>A 100 900</p>
+            <p>A 100-900</p>
+            <p>A 100 - 900 = -800</p>
+
+            <p>ت ۱۰۰ ۹۰۰</p>
+            <p>ت ۱۰۰-۹۰۰</p>
+            <p dir="auto">ت ۱۰۰ - ۹۰۰ = -۸۰۰</p>
+
+            <br />
+            <br />
+            <br />
+
+            <p dir="auto">
+                ت
+                <span style="unicode-bidi: plaintext">۱۰۰ - ۹۰۰ = -۸۰۰</span>
+            </p>
+            <p dir="auto">
+                ت
+                <span style="unicode-bidi: bidi-override">
+                    ۰۰۸- = ۰۰۹ - ۰۰۱
+                </span>
+            </p>
+        </div>
 
         <label>⬇️ LTR</label>
         <textarea dir="ltr"></textarea>
