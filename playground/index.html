@@ -18,16 +18,28 @@
         </style>
     </head>
     <body contenteditable>
-        <p dir="ltr">ABC 100 - 900 = -800</p>
+        <script>
+            const math = "100 - 900 = -800"
+            const math_reverse = math.split("").reverse().join("")
+        </script>
 
-        <p dir="rtl">ب‌ت‌پ 100 - 900 = -800</p>
+        <p dir="ltr">ABC {math}</p>
+
+        <p dir="rtl">ب‌ت‌پ {math}</p>
         <p dir="rtl">
             ب‌ت‌پ
-            <span style="unicode-bidi: plaintext">100 - 900 = -800</span>
+            <span style="unicode-bidi: plaintext">{math}</span>
         </p>
         <p dir="rtl">
             ب‌ت‌پ
-            <span style="unicode-bidi: bidi-override">008- = 009 - 001</span>
+            <span style="unicode-bidi: bidi-override">{math_reverse}</span>
         </p>
     </body>
+    <script>
+        const vars = { math, math_reverse }
+        document.body.innerHTML = document.body.innerHTML.replace(
+            /{(\w+)}/g,
+            (_, k) => vars[k],
+        )
+    </script>
 </html>
