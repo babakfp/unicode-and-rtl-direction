@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="/styles.css" />
+        <script>
+            const content = `
+100 900
+100-900
+100 - 900 = -800
+
+۱۰۰ ۹۰۰
+۱۰۰-۹۰۰
+۱۰۰ - ۹۰۰ = -۸۰۰
+
+A 100 900
+A 100-900
+A 100 - 900 = -800
+
+ت ۱۰۰ ۹۰۰
+ت ۱۰۰-۹۰۰
+ت ۱۰۰ - ۹۰۰ = -۸۰۰
+`
+
+            window.addEventListener("load", () => {
+                document
+                    .querySelectorAll("textarea")
+                    .forEach((el) => (el.innerHTML = content.trimStart()))
+            })
+        </script>
+        <title>rtl-testing-ground</title>
+    </head>
+    <body>
+        <label>⬇️ CONTENT EDITABLE</label>
+        <div contenteditable>
+            <p dir="auto">100 900</p>
+            <p dir="auto">100-900</p>
+            <p dir="auto">100 - 900 = -800</p>
+
+            <p dir="auto">۱۰۰ ۹۰۰</p>
+            <p dir="auto">۱۰۰-۹۰۰</p>
+            <p dir="auto">۱۰۰ - ۹۰۰ = -۸۰۰</p>
+
+            <p dir="auto">A 100 900</p>
+            <p dir="auto">A 100-900</p>
+            <p dir="auto">A 100 - 900 = -800</p>
+
+            <p dir="auto">ت ۱۰۰ ۹۰۰</p>
+            <p dir="auto">ت ۱۰۰-۹۰۰</p>
+            <p dir="auto">ت ۱۰۰ - ۹۰۰ = -۸۰۰</p>
+
+            <hr style="border-top: 1px solid" />
+
+            <p dir="auto">
+                ت
+                <span style="unicode-bidi: plaintext">۱۰۰ - ۹۰۰ = -۸۰۰</span>
+            </p>
+            <p dir="auto">
+                ت
+                <span style="unicode-bidi: bidi-override">
+                    ۰۰۸- = ۰۰۹ - ۰۰۱
+                </span>
+            </p>
+        </div>
+
+        <label>⬇️ LTR</label>
+        <textarea dir="ltr"></textarea>
+
+        <label>⬇️ RTL</label>
+        <textarea dir="rtl"></textarea>
+
+        <label>⬇️ Auto</label>
+        <textarea dir="auto"></textarea>
+    </body>
+</html>
