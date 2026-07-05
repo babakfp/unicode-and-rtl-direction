@@ -1,2 +1,5 @@
 saveExact: true
 packageLock: false
+packages:
+    - "detector"
+    - "playground"
