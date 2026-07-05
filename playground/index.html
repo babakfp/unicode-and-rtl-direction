@@ -6,10 +6,18 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="/styles.css" />
         <title>rtl-testing-ground</title>
+        <style>
+            p {
+                counter-increment: line;
+            }
+            p:before {
+                content: counter(line) ". ";
+                pointer-events: none;
+                color: gray;
+            }
+        </style>
     </head>
     <body contenteditable>
-        <p>‌</p>
-
         <p dir="ltr">ABC 100 - 900 = -800</p>
 
         <p dir="rtl">ب‌ت‌پ 100 - 900 = -800</p>
@@ -21,7 +29,5 @@
             ب‌ت‌پ
             <span style="unicode-bidi: bidi-override">008- = 009 - 001</span>
         </p>
-
-        <p>‌</p>
     </body>
 </html>
